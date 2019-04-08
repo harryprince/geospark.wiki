@@ -1,2 +1,2 @@
 * [Why `geospark` become a `sparklyr` spatial extension?](https://github.com/harryprince/geospark/wiki/Introduction-&-Philosophy)
-* What `geospark` can do?
+* [What `geospark` can do and how to migrate from `sf` to `geospark`?](https://github.com/harryprince/geospark/wiki/SF-Migration-Guide)
