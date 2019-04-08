@@ -15,25 +15,24 @@ At that time, some candidates as follows:
 1. PostGIS
 5. pyspark and shapely package hacking way
 6. sparklyr and sf R package hacking way
-4. ESRI hive UDF java package
+4. ESRI Hive UDF java package
 1. GeoMesa scala package
 2. GeoSpark scala package
 3. Magellan scala package
 
 Due to the business reason, our scenario is seeking a high precision and high throughput solution on geospatial data processing under a production level.
 
-According to the paper, [Spatial data management in apache spark: the GeoSpark perspective and beyond](http://www.public.asu.edu/~jiayu2/geospark/publication/GeoSpark_Geoinformatica_2018.pdf), GeoSpark beats anyother exist scala package in usability and functionality.
-
 ![](https://camo.githubusercontent.com/fa91da79f446761b4c697ed4c67c6cd3e8268c28/68747470733a2f2f696d6167652d7374617469632e7365676d656e746661756c742e636f6d2f3137312f3035362f313731303536373537332d35636139356666653336343733)
 
-+ Firstly, the PostGIS solution is working on a single machine, and hard to process data in PB or event TB level.
++ Firstly, the **PostGIS** solution is working on a single machine, and hard to process data in PB or event TB level.
 
-+ Secondly, when it comes to the hacking way, sparklyr or pyspark distribute R or Python code solution is lossing performance than the native scala implementation.
++ Secondly, when it comes to **the hacking way**, sparklyr or pyspark distribute R or Python code solution is lossing performance than the native scala implementation.
 
-+ Thirdly, the spatial join performance is pretty slow without spatial index support in ESRI Hive UDF solution.  
++ Thirdly, the spatial join performance is pretty slow without spatial index support in **ESRI Hive UDF** solution.  
 
-+ Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, GeoMesa is too heavy to works with HBase.
++ Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, **GeoMesa** is too heavy to works with HBase.
 
+According to the paper, [Spatial data management in apache spark: the GeoSpark perspective and beyond](http://www.public.asu.edu/~jiayu2/geospark/publication/GeoSpark_Geoinformatica_2018.pdf), GeoSpark beats anyother exist scala package in usability and functionality.
 
 In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package.
 
