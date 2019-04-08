@@ -43,3 +43,4 @@ Currently, `geospark` support the most of important `sf` functions in spark, her
 * [Query the planet: Geospatial big data analytics at Uber](https://www.oreilly.com/ideas/query-the-planet-geospatial-big-data-analytics-at-uber)
 * [GIS with pySpark : A not-so-easy journey](https://gist.github.com/4rzael/bbd543af0cb2ee087771f42c5aefdad7)
 * [Spatial data management in apache spark: the GeoSpark perspective and beyond](http://www.public.asu.edu/~jiayu2/geospark/publication/GeoSpark_Geoinformatica_2018.pdf)
+* [GeoSpark Scala Package Home Page](http://geospark.datasyslab.org/)
