@@ -1,12 +1,16 @@
-## Goal: 
+## Goal
 
 make traditional GISer handle geospatial big data easier.
 
 ----
 
+## Motivation
+
 The origin idea borrows from [Uber](https://www.oreilly.com/ideas/query-the-planet-geospatial-big-data-analytics-at-uber), which proposed an ESRI Hive UDF + Presto solution to solve large-scale geospatial data processing problem with spatial index in production.
 
 However, The Uber solution is not open source yet and Presto is not popular than Spark.
+
+## Comparison
 
 Until 2018, it is hard to find a tidy and easy to learn spatial big data open source solution over the internet.
 
@@ -34,7 +38,9 @@ According to the paper, [Spatial data management in apache spark: the GeoSpark p
 
 ![](https://camo.githubusercontent.com/fa91da79f446761b4c697ed4c67c6cd3e8268c28/68747470733a2f2f696d6167652d7374617469632e7365676d656e746661756c742e636f6d2f3137312f3035362f313731303536373537332d35636139356666653336343733)
 
-In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package.
+## Philosophy
+
+In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package. That means most of the people who already knew `PostGIS` or `sf` R package can hands on `geospark` in few hours. And even the new bee can play with `geospark` with [`sf` cheatsheet](https://github.com/rstudio/cheatsheets/blob/master/sf.pdf) in a very short time.
 
 Currently, `geospark` support the most of important `sf` functions in spark, here is a [summary comparison](https://github.com/harryprince/geospark/blob/master/Reference.md). And the `geospark` R package is keeping close with geospatial and big data community, which powered by [sparklyr](https://spark.rstudio.com), [sf](https://github.com/r-spatial/sf), [dplyr](https://db.rstudio.com/dplyr/) and [dbplyr](https://github.com/tidyverse/dbplyr).
 
