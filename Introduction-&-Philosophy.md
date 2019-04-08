@@ -26,13 +26,13 @@ According to the paper, [Spatial data management in apache spark: the GeoSpark p
 
 ![](https://camo.githubusercontent.com/fa91da79f446761b4c697ed4c67c6cd3e8268c28/68747470733a2f2f696d6167652d7374617469632e7365676d656e746661756c742e636f6d2f3137312f3035362f313731303536373537332d35636139356666653336343733)
 
-Firstly, the PostGIS solution is working on a single machine, and hard to process data in PB or event TB level.
++ Firstly, the PostGIS solution is working on a single machine, and hard to process data in PB or event TB level.
 
-Secondly, when it comes to the hacking way, sparklyr or pyspark distribute R or Python code solution is lossing performance than the native scala implementation.
++ Secondly, when it comes to the hacking way, sparklyr or pyspark distribute R or Python code solution is lossing performance than the native scala implementation.
 
-Thirdly, the spatial join performance is pretty slow without spatial index support in ESRI Hive UDF solution.  
++ Thirdly, the spatial join performance is pretty slow without spatial index support in ESRI Hive UDF solution.  
 
-Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, GeoMesa is too heavy to works with HBase.
++ Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, GeoMesa is too heavy to works with HBase.
 
 
 In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package.
