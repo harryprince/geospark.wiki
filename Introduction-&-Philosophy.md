@@ -51,3 +51,4 @@ Currently, `geospark` support the most of important `sf` functions in spark, her
 * [Spatial data management in apache spark: the GeoSpark perspective and beyond](http://www.public.asu.edu/~jiayu2/geospark/publication/GeoSpark_Geoinformatica_2018.pdf)
 * [GeoSpark Scala Package Home Page](http://geospark.datasyslab.org/)
 * [Geospatial analysis in Azure Databricks – Part II](http://blogs.adatis.co.uk/josemendes/post/Geospatial-analysis-in-Azure-Databricks-Part-II)
+* [combine geomesa-geospark](https://github.com/geoHeil/geomesa-geospark)
