@@ -38,6 +38,17 @@ According to the paper, [Spatial data management in apache spark: the GeoSpark p
 
 ![](https://camo.githubusercontent.com/fa91da79f446761b4c697ed4c67c6cd3e8268c28/68747470733a2f2f696d6167652d7374617469632e7365676d656e746661756c742e636f6d2f3137312f3035362f313731303536373537332d35636139356666653336343733)
 
+#### Summary
+
+Item|GeoSpark|Pyspark+shapely/Sparklyr+sf|GeoMesa|PostGIS|ESRI Hive UDF
+---|---|---|---|---|---|---|---
+usability|*****|*|
+functionality|
+maintainment|
+performance|
+scalability|
+
+
 ## Philosophy
 
 In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package. That means most of the people who already knew `PostGIS` or `sf` R package can hands on `geospark` in few hours. And even the GIS new bee can play with `geospark` with [`sf` cheatsheet](https://github.com/rstudio/cheatsheets/blob/master/sf.pdf) in a very short time too.
