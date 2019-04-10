@@ -51,7 +51,7 @@ scalability|+++++|++++|+++++|+++++|+++++
 
 ## Philosophy
 
-In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package. That means most of the people who already knew `PostGIS` or `sf` R package can hands on `geospark` in few hours. And even the GIS new bee can play with `geospark` with [`sf` cheatsheet](https://github.com/rstudio/cheatsheets/blob/master/sf.pdf) in a very short time too.
+In that, `geospark` R package aims at bringing local [sf](https://github.com/r-spatial/sf) functions to distributed spark mode with [GeoSpark](https://github.com/DataSystemsLab/GeoSpark) scala package in the first stage. That means most of the people who already knew `PostGIS` or `sf` R package can hands on `geospark` in few hours. And even the GIS new bee can play with `geospark` with [`sf` cheatsheet](https://github.com/rstudio/cheatsheets/blob/master/sf.pdf) in a very short time too. And the community is working on `GeoSpark` and `GeoMesa` [fusion project](https://github.com/harryprince/geospark/issues/8), and it will add to R family in the near future.
 
 Currently, `geospark` support the most of important `sf` functions in spark, here is a [summary comparison](https://github.com/harryprince/geospark/blob/master/Reference.md). And the `geospark` R package is keeping close with geospatial and big data community, which powered by [sparklyr](https://spark.rstudio.com), [sf](https://github.com/r-spatial/sf), [dplyr](https://db.rstudio.com/dplyr/) and [dbplyr](https://github.com/tidyverse/dbplyr).
 
