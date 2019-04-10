@@ -45,8 +45,8 @@ Item|GeoSpark|Pyspark+shapely/Sparklyr+sf|GeoMesa|PostGIS|ESRI_Hive_UDF|
 usability|+++++|+|++++|++++|+++++|+++++
 functionality|+++++|++++|+++++|++++|+++++|++++
 maintainment|+++++|++|++|+++|+++|+++++
-performance|+++++|+++|+++|+++++|++
-scalability|+++++|++++|++++|+++++|+++++
+performance|+++++|+++|+++++|+++++|++
+scalability|+++++|++++|+++++|+++++|+++++
 
 
 ## Philosophy
