@@ -32,7 +32,7 @@ Due to the business reason, our scenario is seeking a high precision and high th
 
 + Thirdly, the spatial join performance is pretty slow without spatial index support in **ESRI Hive UDF** solution.  
 
-+ Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, **GeoMesa** is too heavy to works with HBase.
++ Lastly, the most competitive package is GeoMesa, which is developed over 10 years and well tested in production. However, **GeoMesa** is too heavy to work with HBase and runs slowly in range join and distance join.
 
 According to the paper, [Spatial data management in apache spark: the GeoSpark perspective and beyond](http://www.public.asu.edu/~jiayu2/geospark/publication/GeoSpark_Geoinformatica_2018.pdf), GeoSpark beats any other exist scala package in usability and functionality.
 
