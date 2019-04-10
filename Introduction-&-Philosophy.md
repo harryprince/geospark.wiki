@@ -40,13 +40,13 @@ According to the paper, [Spatial data management in apache spark: the GeoSpark p
 
 #### Summary
 
-Item|GeoSpark|Pyspark+shapely/Sparklyr+sf|GeoMesa|PostGIS|ESRI Hive UDF|
----|---|---|---|---|---|---|---|
-usability|*****|*|
-functionality|
-maintainment|
-performance|
-scalability|
+Item|GeoSpark|Pyspark+shapely/Sparklyr+sf|GeoMesa|PostGIS|ESRI_Hive_UDF|
+---|---|---|---|---|---|
+usability|+++++|+|++++|++++|+++++|+++++
+functionality|+++++|++++|+++++|++++|+++++|++++
+maintainment|+++++|++|++|+++|+++|+++++
+performance|+++++|+++|+++|+++++|++
+scalability|+++++|++++|++++|+++++|+++++
 
 
 ## Philosophy
