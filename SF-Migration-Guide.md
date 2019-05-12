@@ -7,7 +7,7 @@ Return a specified ST_Geometry value from Well-Known Text representation (WKT)|`
 Return Well-Known Text representation (WKT) from a specified ST_Geometry value|`st_as_text`|`ST_As_Text`
 Returns an ST_Point with the given coordinate values. OGC alias for ST_MakePoint|`st_point`|`ST_Point`
 Returns a polygon built from the specified linestring and SRID|`st_polygon`|`ST_Polygon `
-
+Returns a a specified ST_Geometry value from dataframe|`st_as_sf(df, coords = c("x", "y"))`|-
 
 ### Geometry Measurement
 
