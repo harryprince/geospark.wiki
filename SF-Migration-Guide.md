@@ -36,12 +36,13 @@ Returns TRUE if the Geometries "spatially overlap"|`st_overlaps`|`ST_Overlaps`|
 
 definition|sf|geospark
 ---|---|---
-|`st_convexhull`|`ST_ConvexHull`
-|`st_envelope`|`ST_Envelope`
-|`st_centroid`|`ST_Centroid`
-|`st_set_precision`|`ST_PrecisionReduce`
-|`st_is_simple`|`ST_IsSimple`
-|`st_buffer`|`ST_Buffer`
+Return the Convex Hull of polgyon A|`st_convexhull`|`ST_ConvexHull`
+Return the envelop boundary of A|`st_envelope`|`ST_Envelope`
+Return the centroid point of A|`st_centroid`|`ST_Centroid`
+Reduce the decimals places in the coordinates of the geometry to the given number of decimal places. The last decimal place will be rounded|`st_set_precision`|`ST_PrecisionReduce`
+Return TRUE if geometry's only self-intersections are at boundary points|`st_is_simple`|`ST_IsSimple`
+Return TRUE if a geometry is well formed|`st_is_valid`|`ST_IsValid`
+Returns a geometry/geography that represents all points whose distance from this Geometry/geography is less than or equal to distance |`st_buffer`|`ST_Buffer`
 
 
 
