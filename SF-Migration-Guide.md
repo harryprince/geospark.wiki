@@ -3,14 +3,19 @@
 definition|sf|geospark
 ---|---|---
 Coordinate Reference System / Spatial Reference System Transformation: for exmaple, from WGS84 (EPSG:4326, degree-based), to EPSG:3857 (meter-based)|`st_transform`|`ST_Transform`
+Return a specified ST_Geometry value from Well-Known Text representation (WKT)|`st_geomfromtext`|`ST_GeomFromText` 
+Return Well-Known Text representation (WKT) from a specified ST_Geometry value|`st_as_text`|`ST_As_Text`
+Returns an ST_Point with the given coordinate values. OGC alias for ST_MakePoint|`st_point`|`ST_Point`
+Returns a polygon built from the specified linestring and SRID|`st_polygon`|`ST_Polygon `
 
 
 ### Geometry Measurement
 
 definition|sf|geospark
 ---|---|---
-calculate polygon area|`st_area`|`ST_Area`
-calculate line length|`st_length`|`ST_Length`
+Return polygon area of a geometry|`st_area`|`ST_Area`
+Return line length of a geometry|`st_length`|`ST_Length`
+Return distance between two geomerties|`st_distance`|`ST_Distance`
 
 ### DE9IM
 
@@ -26,6 +31,18 @@ Returns TRUE if the given Geometries are "spatially equal" |`st_equals`|`ST_Equa
 Returns TRUE if the given two geometry objects are "spatially cross" | `st_crosses`|`ST_Crosses`|
 Returns TRUE if the only points in common between A and B lie in the union of the boundaries of A and B|`st_touches`|`ST_Touches`|
 Returns TRUE if the Geometries "spatially overlap"|`st_overlaps`|`ST_Overlaps`|
+
+### More Advanced Operations
+
+definition|sf|geospark
+---|---|---
+|`st_convexhull`|`ST_ConvexHull`
+|`st_envelope`|`ST_Envelope`
+|`st_centroid`|`ST_Centroid`
+|`st_set_precision`|`ST_PrecisionReduce`
+|`st_is_simple`|`ST_IsSimple`
+|`st_buffer`|`ST_Buffer`
+
 
 
 ## References
