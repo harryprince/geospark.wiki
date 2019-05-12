@@ -32,6 +32,13 @@ Returns TRUE if the given two geometry objects are "spatially cross" | `st_cross
 Returns TRUE if the only points in common between A and B lie in the union of the boundaries of A and B|`st_touches`|`ST_Touches`|
 Returns TRUE if the Geometries "spatially overlap"|`st_overlaps`|`ST_Overlaps`|
 
+### Aggregate function
+
+definition|sf|geospark
+---|---|---
+Return the entire envelope boundary of all geometries in A|-|`ST_Envelope_Aggr `
+Return the polygon union of all polygons in A|`st_union`|`ST_Union_Aggr `
+
 ### More Advanced Operations
 
 definition|sf|geospark
