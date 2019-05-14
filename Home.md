@@ -1,2 +1,2 @@
-* [Why `geospark` join the `sparklyr` spatial extension family?](https://github.com/harryprince/geospark/wiki/Introduction-&-Philosophy)
+* [Why `geospark` joins the `sparklyr` spatial extension family?](https://github.com/harryprince/geospark/wiki/Introduction-&-Philosophy)
 * [What `geospark` can do and how to migrate from `sf` to `geospark`?](https://github.com/harryprince/geospark/wiki/SF-Migration-Guide)
