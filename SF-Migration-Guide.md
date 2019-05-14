@@ -45,7 +45,7 @@ Return the polygon union of all polygons in A|`st_union`|`ST_Union_Aggr `
 
 definition|sf|geospark
 ---|---|---
-Return the Convex Hull of polgyon A|`st_convexhull`|`ST_ConvexHull`
+Return the Convex Hull of polgyon A|`st_convex_hull`|`ST_ConvexHull`
 Return the envelop boundary of A|`st_envelope`|`ST_Envelope`
 Return the centroid point of A|`st_centroid`|`ST_Centroid`
 Reduce the decimals places in the coordinates of the geometry to the given number of decimal places. The last decimal place will be rounded|`st_set_precision`|`ST_PrecisionReduce`
